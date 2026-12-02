@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Responsive one-page portfolio built with Flexbox, CSS Grid, media queries and CSS animations.">
+
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER (Flexbox: logo + nav) ============ -->
+  <header class="header">
+    <a href="#home" class="logo">My Portfolio</a>
+    <nav class="nav" aria-label="Main navigation">
+      <ul class="nav__list">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO (Flexbox: text left, image right) ============ -->
+    <section id="home" class="hero">
+      <div class="hero__text">
+        <h1 class="hero__title">Hi, I am <span class="hero__role">Full Stack Developer</span></h1>
+        <p class="hero__sub">Building modern web applications with the MERN stack.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero__image">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlByb2ZpbGUgYXZhdGFyIj4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIyMDAiIHI9IjIwMCIgZmlsbD0iI2NmZTJmZiIvPgogIDxwYXRoIGQ9Ik0yMDAgMGEyMDAgMjAwIDAgMCAxIDAgNDAwIDI2MCAyNjAgMCAwIDAgMC00MDB6IiBmaWxsPSIjYjhkM2ZiIiBvcGFjaXR5PSIuNyIvPgogIDxwYXRoIGQ9Ik02MCAzNzJjMTAtNjAgNjAtOTAgMTQwLTkwczEzMCAzMCAxNDAgOTBhMjAwIDIwMCAwIDAgMS0yODAgMHoiIGZpbGw9IiM0YTdmYWIiLz4KICA8cGF0aCBkPSJNMjAwIDI4MmwtNDgtMjItMjYgMjAgNzQgMTIwIDc0LTEyMC0yNi0yMHoiIGZpbGw9IiMzNTYwN2YiLz4KICA8cGF0aCBkPSJNMTcwIDI2Mmg2MGwtMzAgNjB6IiBmaWxsPSIjZjJmOGZmIi8+CiAgPHBhdGggZD0iTTIwMCAzMDBsLTE0IDEyIDE0IDYyIDE0LTYyeiIgZmlsbD0iI2UwNzA3ZiIvPgogIDxyZWN0IHg9IjE3MiIgeT0iMjIyIiB3aWR0aD0iNTYiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0iI2ZmY2RiOCIvPgogIDxlbGxpcHNlIGN4PSIyMDAiIGN5PSIxNjgiIHJ4PSI1OCIgcnk9IjcwIiBmaWxsPSIjZmZkOWM4Ii8+CiAgPHBhdGggZD0iTTE0MiAxNjBjLTgtNjAgMjQtODYgNjItODIgMzQtNiA2MCAyMCA1NCA4Mi0xMC0zMC0yNC00NC01OC00NHMtNDggMTQtNTggNDR6IiBmaWxsPSIjM2E1ZjgwIi8+Cjwvc3ZnPgo=" alt="Profile picture of John Doe" width="400" height="400">
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <h2 class="section__title">About Me</h2>
+      <div class="about">
+        <p>
+          Hello! My name is John Doe, and I am currently learning web development. This is my portfolio
+          website where I showcase my passion for creating interactive and responsive web pages. I am a
+          B.Tech (AIML) student at KR Mangalam University, deeply interested in technology and coding.
+        </p>
+        <p>
+          I love exploring new skills every day and always aim to improve my knowledge in the field of web
+          development. With a hardworking and consistent mindset, I am determined to grow as a developer and
+          build creative projects that make a real impact. Outside of coding, I enjoy solving problems,
+          reading about new technologies and collaborating on team projects.
+        </p>
+        <ul class="about__stats">
+          <li><strong>10+</strong><span>Practice Projects</span></li>
+          <li><strong>6</strong><span>Technologies Learned</span></li>
+          <li><strong>2nd</strong><span>Year B.Tech</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS (CSS Grid cards) ============ -->
+    <section id="skills" class="section">
+      <h2 class="section__title">My Skills</h2>
+      <div class="grid">
+        <article class="card card--skill"><h3>HTML5</h3><p>Semantic markup, forms, accessibility basics.</p><span class="tag">Intermediate</span></article>
+        <article class="card card--skill"><h3>CSS3</h3><p>Flexbox, Grid, animations, responsive design.</p><span class="tag">Intermediate</span></article>
+        <article class="card card--skill"><h3>JavaScript</h3><p>DOM manipulation, ES6+, events.</p><span class="tag">Learning</span></article>
+        <article class="card card--skill"><h3>React</h3><p>Components, props, state and hooks.</p><span class="tag">Learning</span></article>
+        <article class="card card--skill"><h3>Node.js &amp; Express</h3><p>REST APIs and server-side basics.</p><span class="tag">Beginner</span></article>
+        <article class="card card--skill"><h3>Git &amp; GitHub</h3><p>Version control, branching, pull requests.</p><span class="tag">Intermediate</span></article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (CSS Grid cards) ============ -->
+    <section id="projects" class="section">
+      <h2 class="section__title">My Projects</h2>
+      <div class="grid">
+        <article class="card card--project">
+          <div class="card__thumb" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Project 1 &ndash; Static Webpage</h3>
+          <p>A simple HTML &amp; CSS webpage with clean semantic structure and a consistent layout.</p>
+          <span class="tag">HTML · CSS</span>
+        </article>
+        <article class="card card--project">
+          <div class="card__thumb" aria-hidden="true">✓</div>
+          <h3>Project 2 &ndash; To-Do App</h3>
+          <p>A mini task manager that lets users add, complete and delete tasks using JavaScript.</p>
+          <span class="tag">HTML · CSS · JS</span>
+        </article>
+        <article class="card card--project">
+          <div class="card__thumb" aria-hidden="true">☀</div>
+          <h3>Project 3 &ndash; Weather Dashboard</h3>
+          <p>Fetches live weather data from a public API and displays it in a responsive layout.</p>
+          <span class="tag">JS · API</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <h2 class="section__title">Contact Me</h2>
+      <form class="form" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn btn--block">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER (Flexbox) ============ -->
+  <footer class="footer">
+    <p>&copy; 2025 John Doe. All rights reserved.</p>
+    <ul class="footer__links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+  <a href="#home" class="to-top">&uarr; Back to Top</a>
+</body>
+</html>
